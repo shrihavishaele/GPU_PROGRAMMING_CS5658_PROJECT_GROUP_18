@@ -7,12 +7,12 @@ A high-performance implementation, optimization, and comparative study of four p
 
 ## Team Members (Group 18)
 
-| Name | Roll Number |
-| :--- | :--- |
-| **Shri Havish Aele** | `142301003` |
-| **K Saideep** | `112301018` |
-| **U Sai Vignesh** | `112301034` |
-| **T G Sasi Kiran** | `112301033` |
+| Name | Roll Number | Folder | Report |
+| :--- | :--- | :--- | :--- |
+| **Shri Havish Aele** | `142301003` | [sample_sort](sample_sort) | [sample_sort/sample_sort_report.pdf](sample_sort/sample_sort_report.pdf) |
+| **K Saideep** | `112301018` | [radix_sort](radix_sort) | [radix_sort/radix_sort_report.pdf](radix_sort/radix_sort_report.pdf) |
+| **U Sai Vignesh** | `112301034` | [mergesort](mergesort) | [mergesort/mergesort_report.pdf](mergesort/mergesort_report.pdf) |
+| **T G Sasi Kiran** | `112301033` | [bitonic_sort](bitonic_sort) | [bitonic_sort/bitonic_report.pdf](bitonic_sort/bitonic_report.pdf) |
 
 ---
 
